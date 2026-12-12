@@ -12,17 +12,28 @@
     <meta name="author" content="Rida &amp; Umarul" />
 
     <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://rida-umarul.vercel.app/" />
     <meta property="og:title" content="Rida &amp; Umarul · Nikkah Invitation" />
     <meta property="og:description" content="Rida Fazal &amp; Umarul Farooque invite you to their Nikkah on Saturday 16 January 2027 at 5:00 PM, Malabar Marina Convention Centre, Cheruvannur, Kozhikode." />
-    <meta property="og:image" content="/opening-video-poster.jpg" />
+    <meta property="og:image" content="https://rida-umarul.vercel.app/og-image.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
 
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="Rida &amp; Umarul · Nikkah Invitation" />
     <meta name="twitter:description" content="Rida Fazal &amp; Umarul Farooque invite you to their Nikkah on Saturday 16 January 2027 at 5:00 PM, Malabar Marina Convention Centre, Cheruvannur, Kozhikode." />
-    <meta name="twitter:image" content="/opening-video-poster.jpg" />
+    <meta name="twitter:image" content="https://rida-umarul.vercel.app/og-image.jpg" />
 
     <link rel="icon" type="image/x-icon" href="/favicon.ico">
     <link rel="stylesheet" crossorigin href="/assets/index-tbesyw6S.css">
+    <style>
+      /* Keep the invitation text clear of the countdown's top lace, which grows with screen width */
+      #invitation { padding-bottom: calc(72px + 21.5vw); }
+      /* Stop the gift lace frame spilling over the footer on wider phones */
+      @media (max-width: 767px) { img[src*="lace-square-white-2"] { max-width: 580px; } }
+      /* Keep the footer rings and text above the lace */
+      footer > div { position: relative; z-index: 30; }
+    </style>
     
     <!-- Central Wedding Configuration (Easily edit names, date, venue, text) -->
     <script src="/wedding-config.js"></script>
