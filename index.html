@@ -36,6 +36,8 @@
         .dress-note { margin-left: 0; margin-right: 0; font-size: 10.5px; }
         a[class*="px-14"] { padding-left: 1.75rem; padding-right: 1.75rem; }
       }
+      /* Keep the footer lace from covering the bottom of the gift frame */
+      @media (max-width: 767px) { footer { margin-top: 22vw; } }
       /* Keep the footer rings and text above the lace */
       footer > div { position: relative; z-index: 30; }
     </style>
