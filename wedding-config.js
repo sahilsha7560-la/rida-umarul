@@ -40,6 +40,8 @@ window.WEDDING_CONFIG = {
   weddingVenue: "Malabar Marina Convention Centre",
   weddingCity: "Cheruvannur, Near Feroke Old Bridge, Madhura Bazar Road, Kozhikode, Kerala",
   weddingMapsUrl: "https://www.google.com/maps/search/?api=1&query=Malabar+Marina+Convention+Centre+Cheruvannur+Kozhikode",
+  // Shown under the venue on the invitation card. Empty = hidden.
+  arrivalNote: "Please plan to arrive a little before 5:00 PM,\nso you can settle in before the Nikkah.",
 
   weddingClosing1: "Two hearts, two families, one beautiful beginning.",
   weddingClosing2: "Your gracious presence and duas will make this joyous occasion truly memorable.",
@@ -81,6 +83,19 @@ window.WEDDING_CONFIG = {
   // Number with country code, digits only, e.g. "919876543210".
   rsvpWhatsapp: "",
   rsvpDeadline: "5 January 2027",
+
+  // Wishes Wall — guests' wishes are saved in Firebase Firestore and shown live.
+  wishesTitle: "Wishes & Duas",
+  wishesSubtitle: "Leave a few words of love for Rida & Farook. Your wishes will appear here for everyone to see.",
+  // Paste your Firebase web app config here (Firebase console → Project settings → Your apps).
+  firebase: {
+    apiKey: "AIzaSyB16jZd7M3OYE2s51-xB17cn8JJZR7uaZA",
+    authDomain: "rida-umarul.firebaseapp.com",
+    projectId: "rida-umarul",
+    storageBucket: "rida-umarul.firebasestorage.app",
+    messagingSenderId: "641874969065",
+    appId: "1:641874969065:web:dd81edac195cd46e10cb78"
+  },
 
   // Couple Hashtag
   hashtag: "#RidaAndFarook"

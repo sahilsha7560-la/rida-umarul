@@ -1,0 +1,41 @@
+/* Wishes wall — matches the cream / deep-brown invitation palette */
+.wishes-section { padding: 6rem 1.25rem 5rem; background: hsl(var(--background)); color: hsl(var(--foreground)); }
+.ww-inner { max-width: 64rem; margin: 0 auto; text-align: center; }
+.ww-kicker { font-family: Inter, Helvetica, Arial, sans-serif; font-size: 11px; letter-spacing: .28em; text-transform: uppercase; opacity: .6; }
+.ww-title { font-family: "Instrument Serif", serif; font-size: clamp(3rem, 11vw, 4.5rem); line-height: 1; margin-top: .6rem; }
+.ww-sub { font-family: Inter, Helvetica, Arial, sans-serif; font-weight: 300; font-size: 13px; line-height: 1.7; max-width: 26rem; margin: 1.25rem auto 0; opacity: .8; }
+
+.ww-form { max-width: 30rem; margin: 2.5rem auto 0; display: grid; gap: .75rem; text-align: left; }
+.ww-input { width: 100%; background: hsl(0 0% 100% / .55); border: 1px solid hsl(var(--foreground) / .22); border-radius: 14px;
+  padding: .85rem 1rem; font: 300 14px/1.5 Inter, Helvetica, Arial, sans-serif; color: hsl(var(--foreground)); outline: none; transition: border-color .2s, box-shadow .2s; }
+.ww-input::placeholder { color: hsl(var(--foreground) / .45); }
+.ww-input:focus { border-color: hsl(var(--foreground) / .55); box-shadow: 0 0 0 4px hsl(var(--foreground) / .06); }
+.ww-text { resize: vertical; min-height: 7rem; font-family: "Instrument Serif", serif; font-size: 18px; }
+.ww-row { display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
+.ww-count { font: 300 11px Inter, sans-serif; opacity: .5; letter-spacing: .05em; }
+.ww-btn { border: 1px solid hsl(var(--foreground) / .45); border-radius: 999px; padding: .85rem 2.2rem; background: transparent; cursor: pointer;
+  color: hsl(var(--foreground)); font: 400 11px Inter, sans-serif; letter-spacing: .2em; text-transform: uppercase; transition: background .25s, color .25s; }
+.ww-btn:hover:not(:disabled) { background: hsl(var(--foreground)); color: hsl(var(--background)); }
+.ww-btn:disabled { opacity: .5; cursor: default; }
+.ww-status { min-height: 1.2em; text-align: center; font: italic 300 13px Inter, sans-serif; opacity: .75; }
+
+.ww-wall { margin-top: 3.5rem; columns: 1; column-gap: 1.1rem; text-align: left; }
+@media (min-width: 640px) { .ww-wall { columns: 2; } }
+@media (min-width: 1024px) { .ww-wall { columns: 3; } }
+.ww-card { break-inside: avoid; margin: 0 0 1.1rem; position: relative; padding: 2.4rem 1.4rem 1.2rem;
+  background: linear-gradient(180deg, hsl(0 0% 100% / .75), hsl(0 0% 100% / .45));
+  border: 1px solid hsl(var(--foreground) / .12); border-radius: 18px;
+  box-shadow: 0 1px 0 hsl(0 0% 100% / .8) inset, 0 10px 30px -18px hsl(var(--foreground) / .35); }
+.ww-card::after { content: ""; position: absolute; inset: 6px; border: 1px dashed hsl(var(--foreground) / .12); border-radius: 13px; pointer-events: none; }
+.ww-new { animation: ww-in .7s cubic-bezier(.22,1,.36,1) both; animation-delay: var(--d, 0ms); }
+@keyframes ww-in { from { opacity: 0; transform: translateY(14px) scale(.98); } to { opacity: 1; transform: none; } }
+.ww-quote { position: absolute; top: .35rem; left: 1.1rem; font: 3.2rem/1 "Instrument Serif", serif; opacity: .18; }
+.ww-card blockquote { margin: 0; font: 400 1.2rem/1.45 "Instrument Serif", serif; white-space: pre-line; overflow-wrap: anywhere; }
+.ww-card figcaption { display: flex; justify-content: space-between; align-items: baseline; gap: .75rem; margin-top: 1rem;
+  padding-top: .7rem; border-top: 1px solid hsl(var(--foreground) / .1); }
+.ww-name { font: 500 11px Inter, sans-serif; letter-spacing: .18em; text-transform: uppercase; overflow-wrap: anywhere; }
+.ww-time { font: 300 11px Inter, sans-serif; opacity: .5; white-space: nowrap; }
+.ww-empty { margin-top: 2rem; font: italic 1.25rem "Instrument Serif", serif; opacity: .6; }
+.ww-empty[hidden], .ww-more[hidden] { display: none; }
+.ww-more { margin-top: 1.5rem; background: none; border: 0; cursor: pointer; color: hsl(var(--foreground));
+  font: 400 11px Inter, sans-serif; letter-spacing: .2em; text-transform: uppercase; text-decoration: underline; text-underline-offset: 6px; }
