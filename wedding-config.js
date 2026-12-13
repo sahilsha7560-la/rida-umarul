@@ -5,11 +5,11 @@
 window.WEDDING_CONFIG = {
   // Couple Names
   partnerA: "Rida",
-  partnerB: "Umarul",
+  partnerB: "Farook",
   partnerAFull: "Rida Fazal",
   partnerBFull: "Umarul Farooque",
-  coupleTitle: "Rida & Umarul",
-  monogram: "R & U",
+  coupleTitle: "Rida & Farook",
+  monogram: "R & F",
 
   // Page 1 — The Invitation (wording follows the printed card)
   bismillahArabic: "بِسْمِ ٱللَّٰهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ",
@@ -83,5 +83,5 @@ window.WEDDING_CONFIG = {
   rsvpDeadline: "5 January 2027",
 
   // Couple Hashtag
-  hashtag: "#RidaAndUmarul"
+  hashtag: "#RidaAndFarook"
 };
