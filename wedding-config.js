@@ -66,7 +66,7 @@ window.WEDDING_CONFIG = {
   receptionClosing2: "With love, and a thousand thank-yous in advance!",
 
   // Opening Video Experience
-  openingVideoUrl: "/opening-video.mp4",
+  openingVideoUrl: "/opening-video.mp4?v=2",
   openingPosterUrl: "/opening-video-poster.jpg",
   openingPrompt: "Tap anywhere to open",
   openingSubPrompt: "Music will play",
