@@ -41,7 +41,7 @@ window.WEDDING_CONFIG = {
   weddingCity: "Cheruvannur, Near Feroke Old Bridge, Madhura Bazar Road, Kozhikode, Kerala",
   weddingMapsUrl: "https://www.google.com/maps/search/?api=1&query=Malabar+Marina+Convention+Centre+Cheruvannur+Kozhikode",
   // Shown under the venue on the invitation card. Empty = hidden.
-  arrivalNote: "Please plan to arrive a little before 5:00 PM,\nso you can settle in before the Nikkah.",
+  arrivalNote: "We kindly request your gracious presence before 5:00 PM,\nprior to the commencement of the Nikkah ceremony.",
 
   weddingClosing1: "Two hearts, two families, one beautiful beginning.",
   weddingClosing2: "Your gracious presence and duas will make this joyous occasion truly memorable.",

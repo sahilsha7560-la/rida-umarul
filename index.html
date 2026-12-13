@@ -30,6 +30,9 @@
     <style>
       /* Keep the invitation text clear of the countdown's top lace, which grows with screen width */
       #invitation { padding-bottom: calc(72px + 21.5vw); }
+      /* Give the Bismillah room below the lace and above the line under it */
+      #invitation { padding-top: calc(64px + 11vw); }
+      #invitation p[lang="ar"]:first-child { margin-bottom: 1.25rem; }
       /* Stop the gift lace frame spilling over the footer on wider phones */
       @media (max-width: 767px) { img[src*="lace-square-white-2"] { max-width: 580px; } }
       /* Small phones: keep the dress code text inside its frame and the booking button on one line */
@@ -44,7 +47,7 @@
     </style>
     
     <!-- Central Wedding Configuration (Easily edit names, date, venue, text) -->
-    <script src="/wedding-config.js?v=3"></script>
+    <script src="/wedding-config.js?v=4"></script>
     
     <script type="module" crossorigin src="/assets/index-BtxrvcwD.js?v=8"></script>
     <script type="module" src="/wishes.js?v=1"></script>
