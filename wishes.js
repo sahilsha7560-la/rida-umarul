@@ -76,7 +76,9 @@ function mountWishesWall(root) {
   };
   more.addEventListener("click", () => { shown += PAGE; render(); });
 
-  Promise.all([import(FB + "firebase-app.js"), import(FB + "firebase-firestore.js")]).then(([app, fs]) => {
+  // Until Firebase is ready, stop the form from reloading the page
+  form.addEventListener("submit", (e) => e.preventDefault());
+  const connect = () => Promise.all([import(FB + "firebase-app.js"), import(FB + "firebase-firestore.js")]).then(([app, fs]) => {
     const db = fs.getFirestore(app.initializeApp(cfg));
     const col = fs.collection(db, "wishes");
     fs.onSnapshot(fs.query(col, fs.orderBy("createdAt", "desc"), fs.limit(300)), (snap) => {
@@ -105,6 +107,13 @@ function mountWishesWall(root) {
       } finally { btn.disabled = false; }
     });
   }).catch(() => { status.textContent = "Could not connect to the wishes wall."; });
+
+  // Load Firebase only when the guest is near the wall, to keep the first load light
+  if (!("IntersectionObserver" in window)) return connect();
+  const io = new IntersectionObserver((es) => {
+    if (es.some((e) => e.isIntersecting)) { io.disconnect(); connect(); }
+  }, { rootMargin: "900px 0px" });
+  io.observe(root);
 }
 
 window.mountWishesWall = mountWishesWall;
