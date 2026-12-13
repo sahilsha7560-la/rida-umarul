@@ -40,7 +40,7 @@ window.WEDDING_CONFIG = {
   weddingVenue: "Malabar Marina Convention Centre",
   weddingCity: "Cheruvannur, Near Feroke Old Bridge, Madhura Bazar Road, Kozhikode, Kerala",
   weddingMapsUrl: "https://www.google.com/maps/search/?api=1&query=Malabar+Marina+Convention+Centre+Cheruvannur+Kozhikode",
-  // Shown under the venue on the invitation card. Empty = hidden.
+  // Shown under the "View Wedding Location" button. Empty = hidden.
   arrivalNote: "We kindly request your gracious presence before 5:00 PM,\nprior to the commencement of the Nikkah ceremony.",
 
   weddingClosing1: "Two hearts, two families, one beautiful beginning.",
@@ -72,7 +72,7 @@ window.WEDDING_CONFIG = {
   openingSubPrompt: "Music will play",
 
   // Background Music
-  musicUrl: "/__l5e/assets-v1/2fca3877-3b8f-4d30-80c3-ee4bab23b409/until-were-gone-opt.mp3",
+  musicUrl: "/wedding-music.mp3",
 
   // Gift Section
   giftTitle: "With Your Duas",
